@@ -1,214 +1,277 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Raiz Do Bem</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raiz Cultural — A arte vive e o conhecimento é diverso</title>
+<meta name="description" content="Raiz Cultural é um canal feito de jovens para jovens, espalhando a diversidade cultural do Brasil através de posts, pesquisas e audiovisual.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/caviar-dreams" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-    <script src="header.js"></script>
-        <main>
 
-    <section id="home" class="inicial">
-        
-    </section>
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark">
+        <img src="assets/selo.png" alt="Lazuri, mascote da Raiz Cultural">
+      </span>
+      <span class="brand-text">Raiz Cultural</span>
+    </a>
 
-        <section id="" class="hero-section">
-            <h1>Bem-vindo a Raiz cultural</h1>
-            <p>A arte vive e o conhecimento é diverso</p>
-            <p>A Raiz Cultural é uma empresa focada em fazer com que a cultura do Brasil seja mais reconhecida pelos próprios brasileiros. Nosso papel é agir como um canal infográfico, com alguns trabalhos de audiovisual, por meio de posts e vídeos no Instagram.
-Valorizamos a diversidade cultural do nosso querido país latino americano.
-Feita de jovens para jovens, conectando ideias e transformando vozes!</p>
-        </section>
+    <nav class="main-nav" id="mainNav">
+      <a href="#sobre">Sobre nós</a>
+      <a href="#missao">Missão &amp; Valores</a>
+      <a href="#posts">Últimos Posts</a>
+      <a href="#equipe">Equipe</a>
+      <a href="https://www.instagram.com/orgraizcultural/" target="_blank" rel="noopener" class="nav-cta">Instagram</a>
+    </nav>
 
-        <section id="about" class="content-block">
-            <h2>Sobre nós</h2><p>Quem somos?</p>
-            <div class="post-grid">
-                <article class="blog-post">
-                    <h3>Missão</h3>
-                    <img src="missao.png" alt="Imagem do Post 1" class="responsive-image">
-                    <p>Espalhar cultura através de pesquisas e divulgação de dados por meio de posts em redes sociais.</p>
-                   
-                </article>
-                <article class="blog-post">
-                    <h3>Valores</h3>
-                    <img src="valores.png" alt="Imagem do Post 2" class="responsive-image">
-                    <p>Ser referência em comunicação e pesquisa para fins culturais.</p>
-                </article>
-                <article class="blog-post">
-                    <h3>Visão</h3>
-                    <img src="visao.png" alt="Imagem do Post 3" class="responsive-image">
-                    <p>🠖 Autenticidade;<br>🠖 Cultura;<br>🠖 Diversidade;<br>🠖 Conhecimento</p>
-                </article>
-            </div>
-        </section>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
 
-        <section id="posts" class="content-block">
-            <h2>Últimos Posts</h2>
+<main id="top">
 
-<div class="post-grid">
-                <article class="blog-post">
-                    <h3>✨ Hoje foi dia de transformar ideias em ação ✨</h3>
-                    <img src="./imagenpost10.jpg" alt="Imagem do Post 1" class="responsive-image">
-                    <p>Participamos do evento “ESPRO que eu Vejo”, em comemoração ao aniversário do ESPRO, realizado na Escola de Artes César Antonio Salvi 🎭...</p>
-                    <a href="post9.html" class="read-more">Ler Mais</a>
-                </article>
-            </div>
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-media">
+      <img src="https://raizculturalespro16484.github.io/Site/imagenpost10.jpg" alt="Ação da Raiz Cultural" loading="eager">
+      <div class="hero-overlay"></div>
+    </div>
 
-            <div class="post-grid">
-                <article class="blog-post">
-                    <h3>Bolsa de Valores, em São Paulo 📊</h3>
-                    <img src="./imagenpost9.png" alt="Imagem do Post 1" class="responsive-image">
-                    <p>No dia 27/01, nossa turma da Espro teve a oportunidade de conhecer a B3 – Bolsa de Valores, em São Paulo 📊...</p>
-                    <a href="post8.html" class="read-more">Ler Mais</a>
-                </article> 
-            </div>
+    <div class="hero-content">
+      <p class="eyebrow eyebrow--light">cultura &amp; diversidade</p>
+      <h1 class="hero-title">A arte vive<br><em>e o conhecimento</em><br>é diverso.</h1>
+      <p class="hero-sub">Um canal infográfico feito de jovens para jovens, espalhando e valorizando a diversidade cultural do nosso querido país latino-americano — conectando ideias e transformando vozes.</p>
+      <div class="hero-actions">
+        <a href="#sobre" class="btn btn--primary">Conheça a nossa missão</a>
+        <a href="#posts" class="btn btn--ghost">Ver últimos posts</a>
+      </div>
+    </div>
+  </section>
 
+  <!-- SOBRE -->
+  <section class="section" id="sobre">
+    <div class="container split">
+      <div class="split-media">
+        <img src="assets/painelinicio.png" alt="Lazuri, mascote da Raiz Cultural, dando boas-vindas">
+        <div class="split-media-frame"></div>
+      </div>
+      <div class="split-copy">
+        <p class="eyebrow">sobre nós</p>
+        <h2>Quem somos?</h2>
+        <p>A <strong>Raiz Cultural</strong> é uma empresa focada em fazer com que a cultura do Brasil seja mais reconhecida pelos próprios brasileiros. Nosso papel é agir como um canal infográfico, com trabalhos de audiovisual, por meio de posts e vídeos no Instagram.</p>
+        <p>Valorizamos a diversidade cultural do nosso querido país latino-americano — feita de jovens para jovens, conectando ideias e transformando vozes.</p>
+      </div>
+    </div>
+  </section>
 
-<div class="post-grid">
-                <article class="blog-post">
-                    <h3>Um feliz ano novo a TODOS!!🤍</h3>
-                    <img src="./imagenpost8.png" alt="Imagem do Post 1" class="responsive-image">
-                    <p>Nós da ORGRAIZDOBEM agradecemos a todos que estiveram conosco nesse ano de 2025...</p>
-                    <a href="post7.html" class="read-more">Ler Mais</a>
-                </article>
-               
-            </div>
+  <!-- MISSAO / VALORES / VISAO -->
+  <section class="section section--tinted" id="missao">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">o que nos move</p>
+      <h2 class="section-title--center">Missão, Valores &amp; Visão</h2>
 
+      <div class="pillars">
+        <article class="pillar-card">
+          <img src="assets/missao.png" alt="Missão">
+          <h3>Missão</h3>
+          <p>Espalhar cultura através de pesquisas e divulgação de dados por meio de posts em redes sociais.</p>
+        </article>
 
-<div class="post-grid">
-                <article class="blog-post">
-                    <h3>Um Feliz Natal aos que ainda estão por aqui!</h3>
-                    <img src="./imagenpost7.png" alt="Imagem do Post 1" class="responsive-image">
-                    <p>Que seja uma data abençoada, com alegria e família reunida. ❤️🎄✨...</p>
-                    <a href="post6.html" class="read-more">Ler Mais</a>
-                </article>
-               
-            </div>
+        <article class="pillar-card">
+          <img src="assets/valores.png" alt="Valores">
+          <h3>Valores</h3>
+          <p>Ser referência em comunicação e pesquisa para fins culturais.</p>
+        </article>
 
-<div class="post-grid">
-                <article class="blog-post">
-                    <h3>✨ Retrospectiva 2025 – Ação que marcou! ✨</h3>
-                    <img src="./imagenpost6.png" alt="Imagem do Post 1" class="responsive-image">
-                    <p>Em parceria com a sala EsproTimes, celebramos nossas conquistas, revisitamos aprendizados e reforçamos a força que temos quando caminhamos juntos...</p>
-                    <a href="post5.html" class="read-more">Ler Mais</a>
-                </article>
-               
-            </div>
+        <article class="pillar-card">
+          <img src="assets/visao.png" alt="Visão">
+          <h3>Visão</h3>
+          <p>Autenticidade &middot; Cultura &middot; Diversidade &middot; Conhecimento</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
+  <!-- POSTS -->
+  <section class="section" id="posts">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">blog</p>
+      <h2 class="section-title--center">Últimos Posts</h2>
 
+      <div class="posts-grid">
 
-  <div class="post-grid">
-                <article class="blog-post">
-                    <h3>Dia dos Professores
-                    </h3>
-                    <img src="./imagenpost4.png" alt="Imagem do Post 1" class="responsive-image">
-                    <p>No dia 14 de outubro, realizamos uma homenagem especial em celebração ao Dia dos Professores.
-O momento foi dedicado a todos os instrutores, que com comprometimento, paciência e dedicação...</p>
-                    <a href="post4.html" class="read-more">Ler Mais</a>
-                </article>
-               
-            </div>
+        <article class="post-card">
+          <div class="post-card-media"><img src="https://raizculturalespro16484.github.io/Site/imagenpost10.jpg" alt="ESPRO que eu Vejo" loading="lazy"></div>
+          <div class="post-card-body">
+            <h3>Hoje foi dia de transformar ideias em ação ✨</h3>
+            <p>Participamos do evento "ESPRO que eu Vejo", em comemoração ao aniversário do ESPRO, realizado na Escola de Artes César Antonio Salvi 🎭...</p>
+            <a href="post9.html" target="_blank" rel="noopener" class="read-more">Ler mais →</a>
+          </div>
+        </article>
 
+        <article class="post-card">
+          <div class="post-card-media"><img src="https://raizculturalespro16484.github.io/Site/imagenpost9.png" alt="Bolsa de Valores" loading="lazy"></div>
+          <div class="post-card-body">
+            <h3>Bolsa de Valores, em São Paulo 📊</h3>
+            <p>No dia 27/01, nossa turma da ESPRO teve a oportunidade de conhecer a B3 – Bolsa de Valores, em São Paulo...</p>
+            <a href="post8.html" target="_blank" rel="noopener" class="read-more">Ler mais →</a>
+          </div>
+        </article>
 
+        <article class="post-card">
+          <div class="post-card-media"><img src="https://raizculturalespro16484.github.io/Site/imagenpost8.png" alt="Feliz ano novo" loading="lazy"></div>
+          <div class="post-card-body">
+            <h3>Um feliz ano novo a TODOS! 🤍</h3>
+            <p>Nós da Raiz Cultural agradecemos a todos que estiveram conosco nesse ano de 2025...</p>
+            <a href="post7.html" target="_blank" rel="noopener" class="read-more">Ler mais →</a>
+          </div>
+        </article>
 
+        <article class="post-card">
+          <div class="post-card-media"><img src="https://raizculturalespro16484.github.io/Site/imagenpost7.png" alt="Feliz Natal" loading="lazy"></div>
+          <div class="post-card-body">
+            <h3>Um Feliz Natal aos que ainda estão por aqui!</h3>
+            <p>Que seja uma data abençoada, com alegria e família reunida. ❤️🎄✨...</p>
+            <a href="post6.html" target="_blank" rel="noopener" class="read-more">Ler mais →</a>
+          </div>
+        </article>
 
+        <article class="post-card">
+          <div class="post-card-media"><img src="https://raizculturalespro16484.github.io/Site/imagenpost6.png" alt="Retrospectiva 2025" loading="lazy"></div>
+          <div class="post-card-body">
+            <h3>Retrospectiva 2025 — Ação que marcou! ✨</h3>
+            <p>Em parceria com a sala EsproTimes, celebramos nossas conquistas, revisitamos aprendizados e reforçamos a força que temos quando caminhamos juntos...</p>
+            <a href="post5.html" target="_blank" rel="noopener" class="read-more">Ler mais →</a>
+          </div>
+        </article>
 
+        <article class="post-card">
+          <div class="post-card-media"><img src="https://raizculturalespro16484.github.io/Site/imagenpost4.png" alt="Dia dos Professores" loading="lazy"></div>
+          <div class="post-card-body">
+            <h3>Dia dos Professores</h3>
+            <p>No dia 14 de outubro, realizamos uma homenagem especial em celebração ao Dia dos Professores, dedicada a todos os instrutores...</p>
+            <a href="post4.html" target="_blank" rel="noopener" class="read-more">Ler mais →</a>
+          </div>
+        </article>
 
+        <article class="post-card">
+          <div class="post-card-media"><img src="https://raizculturalespro16484.github.io/Site/imagenpost1.jpeg" alt="Japan House" loading="lazy"></div>
+          <div class="post-card-body">
+            <h3>Japan House</h3>
+            <p>Um dia na Japan House! Saindo um pouco da rotina para desfrutar das maravilhas de São Paulo...</p>
+            <a href="post1.html" target="_blank" rel="noopener" class="read-more">Ler mais →</a>
+          </div>
+        </article>
 
+        <article class="post-card">
+          <div class="post-card-media"><img src="https://raizculturalespro16484.github.io/Site/imagenpost3.jpeg" alt="Agosto Lilás" loading="lazy"></div>
+          <div class="post-card-body">
+            <h3>Agosto Lilás 💜</h3>
+            <p>Em cada tom de lilás, um grito de liberdade. Que agosto seja o mês de romper silêncios e florescer coragem...</p>
+            <a href="post3.html" target="_blank" rel="noopener" class="read-more">Ler mais →</a>
+          </div>
+        </article>
 
+        <article class="post-card">
+          <div class="post-card-media"><img src="https://raizculturalespro16484.github.io/Site/imagenpost2.jpeg" alt="Campanha contra o cyberbullying" loading="lazy"></div>
+          <div class="post-card-body">
+            <h3>Campanha contra o cyberbullying!</h3>
+            <p>Denuncie essa agressão, seja ela cometida pessoalmente ou de forma digital...</p>
+            <a href="post2.html" target="_blank" rel="noopener" class="read-more">Ler mais →</a>
+          </div>
+        </article>
 
+      </div>
+    </div>
+  </section>
 
+  <!-- EQUIPE -->
+  <section class="section section--dark" id="equipe">
+    <div class="container">
+      <p class="eyebrow eyebrow--light eyebrow--center">bastidores</p>
+      <h2 class="section-title--center section-title--light">Nossa Equipe</h2>
+      <p class="team-intro">Um time de jovens dividido em frentes que fazem a Raiz Cultural acontecer todos os dias.</p>
 
-            
-            <div class="post-grid">
-                <article class="blog-post">
-                    <h3>Japam House
-                    </h3>
-                    <img src="./imagenpost1.jpeg" alt="Imagem do Post 1" class="responsive-image">
-                    <p>Um dia na Japan House! Saindo um pouco da rotina para desfrutar das maravilhas de São Paulo...</p>
-                    <a href="post1.html" class="read-more">Ler Mais</a>
-                </article>
-               
-            </div>
+      <div class="team-grid">
+        <span class="team-pill" data-img="Times/diretortime.png">Diretores</span>
+        <span class="team-pill" data-img="Times/rhtime.png">RH</span>
+        <span class="team-pill" data-img="Times/admtime.png">Administração</span>
+        <span class="team-pill" data-img="Times/eventostime.png">Eventos</span>
+        <span class="team-pill" data-img="Times/titime.png">TI</span>
+        <span class="team-pill" data-img="Times/mrktime.png">Marketing</span>
+        <span class="team-pill" data-img="Times/comunitime.png">Comunicação</span>
+      </div>
+    </div>
+  </section>
 
-             <div class="post-grid">
-                <article class="blog-post">
-                    <h3>Agosto Lilás 💜
-                    </h3>
-                    <img src="./imagenpost3.jpeg" alt="Imagem do Post 1" class="responsive-image">
-                    <p>Em cada tom de lilás, um grito de liberdade. Que agosto seja o mês de romper silêncios e florescer coragem...</p>
-                    <a href="post3.html" class="read-more">Ler Mais</a>
-                </article>
-               
-            </div>
+</main>
 
-             <div class="post-grid">
-                <article class="blog-post">
-                    <h3>Companha contra o cyberbullying! 
-                    </h3>
-                    <img src="./imagenpost2.jpeg" alt="Imagem do Post 1" class="responsive-image">
-                    <p>Denuncie essa agressão, seja ela comentida pessoalmente ou de forma digital...</p>
-                    <a href="post2.html" class="read-more">Ler Mais</a>
-                </article>
-               
-            </div>
-                    </section>
-
-
- <section id="equipe" class="hero-section">
-            <h1>Bem-vindo a Raiz Cultural</h1>
-            <p>Nossa equipe</p>
-        
-
-
-        <!-- Seu bloco original com ID adicionado -->
-<section class="departamentos">
-    <!-- Blocos reorganizados na sequência solicitada -->
-    <div class="blocos-dep" data-img="diretortime.png" style="cursor: pointer;"><h1>Diretores</h1></div>
-    <div class="blocos-dep" data-img="rhtime.png" style="cursor: pointer;"><h1>RH</h1></div>
-    <div class="blocos-dep" data-img="admtime.png" style="cursor: pointer;"><h1>Administração</h1></div>
-    <div class="blocos-dep" data-img="eventostime.png" style="cursor: pointer;"><h1>Eventos</h1></div>
-    <div class="blocos-dep" data-img="titime.png" style="cursor: pointer;"><h1>TI</h1></div>
-    <div class="blocos-dep" data-img="mrktime.png" style="cursor: pointer;"><h1>Marketing</h1></div>
-    <div class="blocos-dep" data-img="comunitime.png" style="cursor: pointer;"><h1>Comunicação</h1></div>
-</section>
-
-
-<!-- Apenas UMA estrutura de Modal para todos -->
 <div id="janela-modal" class="modal">
-    <img src="" alt="Time" id="imagem-modal">
+  <img src="" alt="Foto do time" id="imagem-modal">
 </div>
 
-    </main>
-    <script src="footer.js"></script>
+<footer class="site-footer" id="contato">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="assets/selo.png" alt="Lazuri, mascote da Raiz Cultural">
+      <span>Raiz Cultural</span>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Siga no Instagram</p>
+      <a href="https://www.instagram.com/orgraizcultural/" target="_blank" rel="noopener">@orgraizcultural</a>
+    </div>
+
+    <div class="footer-links">
+      <p class="footer-heading">Navegação</p>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#posts">Últimos Posts</a>
+      <a href="#equipe">Equipe</a>
+    </div>
+  </div>
+  <p class="footer-copy">© 2026 Raiz Cultural — feita de jovens para jovens.</p>
+</footer>
 
 <script>
-// MODAL IMAGEM - INICIO
-const modal = document.getElementById('janela-modal');
-const imgModal = document.getElementById('imagem-modal');
-const blocos = document.querySelectorAll('.blocos-dep');
+// Header muda de estilo ao rolar a página
+const header = document.getElementById('siteHeader');
+const onScroll = () => {
+  if (window.scrollY > 40) header.classList.add('is-scrolled');
+  else header.classList.remove('is-scrolled');
+};
+window.addEventListener('scroll', onScroll);
+onScroll();
 
-blocos.forEach(bloco => {
-    bloco.onclick = function() {
-        const nomeImagem = this.getAttribute('data-img');
-        imgModal.src = "./" + nomeImagem;
-        modal.style.display = "flex";
-    };
+// Menu mobile
+const navToggle = document.getElementById('navToggle');
+const mainNav = document.getElementById('mainNav');
+navToggle.addEventListener('click', () => {
+  const isOpen = mainNav.classList.toggle('is-open');
+  navToggle.setAttribute('aria-expanded', String(isOpen));
 });
 
-imgModal.onclick = function() {
-    modal.style.display = "none";
-};
+// Modal de foto do time — clique num setor pra ver, clique em qualquer lugar pra fechar
+const modal = document.getElementById('janela-modal');
+const imgModal = document.getElementById('imagem-modal');
+document.querySelectorAll('.team-pill').forEach(pill => {
+  pill.style.cursor = 'pointer';
+  pill.addEventListener('click', () => {
+    imgModal.src = pill.getAttribute('data-img');
+    modal.style.display = 'flex';
+  });
+});
+modal.addEventListener('click', () => {
+  modal.style.display = 'none';
+});
 
-modal.onclick = function(e) {
-    if (e.target === modal) {
-        modal.style.display = "none";
-    }
-};
-// MODAL IMAGEM - FIM
 </script>
- 
 </body>
 </html>
